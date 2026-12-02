@@ -47,3 +47,7 @@ please open an issue.
 
 - `manifest.json`: tells the browser the extension's name and that it runs only on claude.ai.
 - `content.js`: the script that catches the Enter key.
+
+## License
+
+MIT. See `LICENSE`.
