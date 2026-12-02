@@ -2,16 +2,17 @@
 
 A tiny Chrome extension for **claude.ai**. In the message box:
 
-- **Enter** does nothing. Your message is not sent.
-- **Cmd+Enter / Ctrl+Enter / Option+Enter** do nothing either.
-- **Shift+Enter** still adds a new line.
-- **The arrow button** is the only way to send.
+- **Enter** alone does nothing. Your message is not sent.
+- **Shift+Enter** or **Cmd+Enter** sends the message.
+- **Ctrl+Enter** and **Option+Enter** do nothing.
+- **The arrow button** sends, as usual.
 
-Long lines wrap on their own, so you can just keep typing.
+There is no key for a new line; long lines wrap on their own, so you just keep typing.
 Nothing else on claude.ai changes (for example, the "rename chat" field
 still works normally), and the extension does nothing on any other website.
-It reads nothing and sends nothing anywhere: it only discards the Enter
-keypress before Claude's page sees it.
+It reads nothing and sends nothing anywhere: it only intercepts the Enter
+key in Claude's message box, and on Shift+Enter or Cmd+Enter it clicks the
+send arrow for you.
 
 ## Install (Chrome, Brave, Edge)
 
@@ -25,7 +26,7 @@ keypress before Claude's page sees it.
 6. Reload any open claude.ai tabs.
 
 To test it, type something in Claude's message box and press Enter.
-Nothing should happen until you click the arrow.
+Nothing should happen. Then press Shift+Enter: the message should send.
 
 To turn it off, use the switch on its card on the `chrome://extensions` page.
 Chrome may sometimes warn about extensions in Developer mode; that's expected
