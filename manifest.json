@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Claude: No Send on Enter",
+  "version": "1.1",
+  "description": "In the claude.ai message box, plain Enter does nothing. Shift+Enter adds a new line. Only the arrow button sends.",
+  "content_scripts": [
+    {
+      "matches": ["https://claude.ai/*", "https://*.claude.ai/*"],
+      "js": ["content.js"],
+      "run_at": "document_start",
+      "all_frames": true
+    }
+  ]
+}
